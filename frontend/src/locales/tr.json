@@ -1,0 +1,21 @@
+{
+  "balance": "Bakiye",
+  "bet": "Bahis",
+  "spin": "ÇEVİR",
+  "buyBonus": "Bonus Satın Al",
+  "bonusCost": "Tutar",
+  "bonusDescription": "Çarpanlı Free Spin'lere anında erişim!",
+  "confirm": "Onayla",
+  "cancel": "İptal",
+  "freeSpins": "Bedava Dönüş",
+  "win": "KAZANÇ",
+  "bigWin": "BÜYÜK KAZANÇ",
+  "megaWin": "MEGA KAZANÇ",
+  "totalWin": "Toplam Kazanç",
+  "loading": "Yükleniyor",
+  "error": "Hata",
+  "sessionExpired": "Oturum süresi doldu. Lütfen yeniden yükleyin.",
+  "insufficientBalance": "Yetersiz bakiye",
+  "minBet": "Min Bahis",
+  "maxBet": "Maks Bahis"
+}

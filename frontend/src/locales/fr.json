@@ -1,0 +1,21 @@
+{
+  "balance": "Solde",
+  "bet": "Mise",
+  "spin": "TOURNER",
+  "buyBonus": "Acheter Bonus",
+  "bonusCost": "Coût",
+  "bonusDescription": "Accès instantané aux tours gratuits avec multiplicateurs!",
+  "confirm": "Confirmer",
+  "cancel": "Annuler",
+  "freeSpins": "Tours Gratuits",
+  "win": "GAIN",
+  "bigWin": "GROS GAIN",
+  "megaWin": "MÉGA GAIN",
+  "totalWin": "Gain Total",
+  "loading": "Chargement",
+  "error": "Erreur",
+  "sessionExpired": "Session expirée. Veuillez recharger.",
+  "insufficientBalance": "Solde insuffisant",
+  "minBet": "Mise Min",
+  "maxBet": "Mise Max"
+}

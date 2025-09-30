@@ -1,0 +1,21 @@
+{
+  "balance": "Balance",
+  "bet": "Bet",
+  "spin": "SPIN",
+  "buyBonus": "Buy Bonus",
+  "bonusCost": "Cost",
+  "bonusDescription": "Get instant access to Free Spins with multipliers!",
+  "confirm": "Confirm",
+  "cancel": "Cancel",
+  "freeSpins": "Free Spins",
+  "win": "WIN",
+  "bigWin": "BIG WIN",
+  "megaWin": "MEGA WIN",
+  "totalWin": "Total Win",
+  "loading": "Loading",
+  "error": "Error",
+  "sessionExpired": "Session expired. Please reload.",
+  "insufficientBalance": "Insufficient balance",
+  "minBet": "Min Bet",
+  "maxBet": "Max Bet"
+}
